@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment &amp; Contact | Model Unisex Salon Varanasi</title>
+    <meta name="description" content="Reserve your haircut, facial, or grooming slot online at Model Unisex Salon, Second Floor, Vinayak Plaza Mall, Maldahiya, Varanasi.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <img src="./images/logo.svg" alt="Model Unisex Salon logo" class="brand-logo" width="38" height="38">
+                <span class="brand-name">Model Unisex Salon</span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+
+            <div class="nav-menu" id="nav-menu">
+                <nav aria-label="Main navigation">
+                    <ul class="nav-links">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="contact.html" class="nav-link active">Book Now</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <button type="button" id="theme-toggle" class="theme-btn">Dark Mode</button>
+                    <a href="contact.html" class="btn btn-primary btn-small">Book Slot</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Reserve Your Chair · Maldahiya, Varanasi</p>
+                <h1>Book Your Appointment</h1>
+                <p>
+                    Fill out the booking form below or message us directly on WhatsApp to lock in your preferred time slot.
+                </p>
+            </div>
+        </section>
+
+        <!-- Booking Form & Studio Contact Info -->
+        <section class="section">
+            <div class="container contact-layout">
+                <div class="booking-form">
+                    <h2>Online Slot Request</h2>
+                    <form action="mailto:kormaxenterprises@gmail.com" method="post" id="booking-form">
+                        <div class="form-group">
+                            <label for="client-name" class="form-label">Full Name</label>
+                            <input type="text" id="client-name" name="clientName" class="form-input" placeholder="Enter your full name" required minlength="2" maxlength="60">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="client-phone" class="form-label">WhatsApp / Mobile Number (10 digits)</label>
+                            <input type="number" id="client-phone" name="clientPhone" class="form-input" placeholder="9876543210" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="client-email" class="form-label">Email Address</label>
+                            <input type="email" id="client-email" name="clientEmail" class="form-input" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service-select" class="form-label">Select Service</label>
+                            <select id="service-select" name="service" class="form-select" required>
+                                <option value="">-- Choose a service --</option>
+                                <option value="Classic Men's Haircut &amp; Wash (Rs. 499)">Classic Men's Haircut &amp; Wash (&#8377;499)</option>
+                                <option value="Women's Creative Cut &amp; Blowout (Rs. 999)">Women's Creative Cut &amp; Blowout (&#8377;999)</option>
+                                <option value="Global Hair Colour (Rs. 3,499)">Global Hair Colour (&#8377;3,499)</option>
+                                <option value="Keratin Smooth Therapy (Rs. 4,499)">Keratin Smooth Therapy (&#8377;4,499)</option>
+                                <option value="Express De-Tan &amp; Cleanup (Rs. 1,199)">Express De-Tan &amp; Cleanup (&#8377;1,199)</option>
+                                <option value="Hydra Glow Signature Facial (Rs. 2,499)">Hydra Glow Signature Facial (&#8377;2,499)</option>
+                                <option value="Beard Sculpt &amp; Hot Towel Shave (Rs. 399)">Beard Sculpt &amp; Hot Towel Shave (&#8377;399)</option>
+                                <option value="Zero Fade &amp; Hair Spa Ritual (Rs. 949)">Zero Fade &amp; Hair Spa Ritual (&#8377;949)</option>
+                                <option value="Campus Refresh Combo (Rs. 799)">Campus Refresh Combo (&#8377;799)</option>
+                                <option value="Executive Weekend Glow Package (Rs. 2,999)">Executive Weekend Glow Package (&#8377;2,999)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferred-date" class="form-label">Preferred Date</label>
+                            <input type="text" id="preferred-date" name="preferredDate" class="form-input" placeholder="e.g. Saturday, 14 Dec" required maxlength="40">
+                        </div>
+
+                        <div class="form-group">
+                            <span class="form-label">Preferred Time Slot</span>
+                            <div class="radio-group">
+                                <label class="inline-choice">
+                                    <input type="radio" name="timeSlot" value="Morning (10 AM - 1 PM)" checked>
+                                    <span>Morning (10:00 AM – 1:00 PM)</span>
+                                </label>
+                                <label class="inline-choice">
+                                    <input type="radio" name="timeSlot" value="Afternoon (1 PM - 5 PM)">
+                                    <span>Afternoon (1:00 PM – 5:00 PM)</span>
+                                </label>
+                                <label class="inline-choice">
+                                    <input type="radio" name="timeSlot" value="Evening (5 PM - 9 PM)">
+                                    <span>Evening (5:00 PM – 9:00 PM)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="client-notes" class="form-label">Style Notes or Questions (Optional)</label>
+                            <textarea id="client-notes" name="notes" class="form-textarea" rows="3" maxlength="300" placeholder="Share any hairstyle reference or skin preference..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="inline-choice">
+                                <input type="checkbox" id="confirm-policy" name="confirmPolicy" required>
+                                <span>I confirm my contact details are accurate for booking confirmation.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Confirm Booking Request</button>
+                        <p id="form-feedback" class="form-feedback"></p>
+                        <div id="booking-summary" class="booking-summary hidden"></div>
+                    </form>
+                </div>
+
+                <aside class="info-panel">
+                    <h2>Visit Our Studio</h2>
+                    <div class="info-block">
+                        <h3>Salon Address</h3>
+                        <p>
+                            Model Unisex Salon<br>
+                            Second Floor, Vinayak Plaza Mall<br>
+                            Maldahiya, Varanasi, Uttar Pradesh
+                        </p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Opening Hours</h3>
+                        <p>Monday – Sunday: 10:00 AM – 9:00 PM</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Direct Contact</h3>
+                        <p>
+                            WhatsApp / Phone: +91 9519455232<br>
+                            Email: kormaxenterprises@gmail.com
+                        </p>
+                    </div>
+
+                    <div class="action-stack">
+                        <a href="https://wa.me/919519455232?text=Hi%20Model%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment." class="btn btn-primary">Book Fast on WhatsApp</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Vinayak+Plaza+Mall+Maldahiya+Varanasi" class="btn btn-outline">Open in Google Maps</a>
+                        <a href="mailto:kormaxenterprises@gmail.com" class="btn btn-secondary">Email Salon Desk</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Model Unisex Salon</h3>
+                    <p>Second Floor, Vinayak Plaza Mall, Maldahiya, Varanasi, Uttar Pradesh</p>
+                    <p>Open Daily: 10:00 AM – 9:00 PM</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Studio</a></li>
+                        <li><a href="services.html">Services &amp; Prices</a></li>
+                        <li><a href="contact.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Connect With Us</h3>
+                    <ul>
+                        <li><a href="https://wa.me/919519455232">WhatsApp: +91 9519455232</a></li>
+                        <li><a href="mailto:kormaxenterprises@gmail.com">Email: kormaxenterprises@gmail.com</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=Vinayak+Plaza+Mall+Maldahiya+Varanasi">Google Maps Location</a></li>
+                        <li>Instagram: [TO REPLACE: @modelunisexsalon]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Model Unisex Salon, Varanasi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

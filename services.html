@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services &amp; Prices | Model Unisex Salon Varanasi</title>
+    <meta name="description" content="Explore haircuts, hair colour, keratin, facials, beard grooming, and combo packages with prices at Model Unisex Salon, Varanasi.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <img src="./images/logo.svg" alt="Model Unisex Salon logo" class="brand-logo" width="38" height="38">
+                <span class="brand-name">Model Unisex Salon</span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+
+            <div class="nav-menu" id="nav-menu">
+                <nav aria-label="Main navigation">
+                    <ul class="nav-links">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="services.html" class="nav-link active">Services</a></li>
+                        <li><a href="contact.html" class="nav-link">Book Now</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <button type="button" id="theme-toggle" class="theme-btn">Dark Mode</button>
+                    <a href="contact.html" class="btn btn-primary btn-small">Book Slot</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Transparent Studio Rate Card</p>
+                <h1>Services &amp; Price Menu</h1>
+                <p>
+                    Filter by category to explore our hair, skincare, grooming, and combo services inspired by top Indian unisex studios.
+                </p>
+            </div>
+        </section>
+
+        <!-- Filterable Services Grid -->
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">All Services</button>
+                    <button type="button" class="filter-btn" data-filter="hair">Hair</button>
+                    <button type="button" class="filter-btn" data-filter="skin">Skin &amp; Facial</button>
+                    <button type="button" class="filter-btn" data-filter="grooming">Grooming</button>
+                    <button type="button" class="filter-btn" data-filter="packages">Packages</button>
+                </div>
+
+                <div class="cards-grid" id="services-grid">
+                    <article class="card service-card" data-category="hair">
+                        <div class="card-body">
+                            <p class="card-meta">Hair · 45 mins</p>
+                            <h3>Classic Men's Haircut &amp; Wash</h3>
+                            <p class="card-price">&#8377;499</p>
+                            <p class="card-text">
+                                Consultation, relaxing scalp wash, precision cut, and styled finish tailored to your face shape.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="hair">
+                        <div class="card-body">
+                            <p class="card-meta">Hair · 60 mins</p>
+                            <h3>Women's Creative Cut &amp; Blowout</h3>
+                            <p class="card-price">&#8377;999</p>
+                            <p class="card-text">
+                                Custom layers, curtain bangs, or wolf cut finished with a bouncy, frizz-free salon blowout.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="hair">
+                        <div class="card-body">
+                            <p class="card-meta">Hair · 120 mins</p>
+                            <h3>Global Hair Colour (Ammonia-Free)</h3>
+                            <p class="card-price">&#8377;3,499</p>
+                            <p class="card-text">
+                                Rich, even salon colour with protective bond-care mask and glossy finish.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="hair">
+                        <div class="card-body">
+                            <p class="card-meta">Hair · 150 mins</p>
+                            <h3>Keratin Smooth Therapy</h3>
+                            <p class="card-price">&#8377;4,499</p>
+                            <p class="card-text">
+                                Deep smoothing treatment that tames frizz, adds mirror shine, and cuts daily styling time.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="skin">
+                        <div class="card-body">
+                            <p class="card-meta">Skin &amp; Facial · 45 mins</p>
+                            <h3>Express De-Tan &amp; Cleanup</h3>
+                            <p class="card-price">&#8377;1,199</p>
+                            <p class="card-text">
+                                Gentle exfoliation, tan-removal pack, steam extraction, and soothing hydration for instant freshness.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="skin">
+                        <div class="card-body">
+                            <p class="card-meta">Skin &amp; Facial · 60 mins</p>
+                            <h3>Hydra Glow Signature Facial</h3>
+                            <p class="card-price">&#8377;2,499</p>
+                            <p class="card-text">
+                                Deep pore cleansing paired with vitamin serum infusion and lymphatic facial massage.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="grooming">
+                        <div class="card-body">
+                            <p class="card-meta">Grooming · 30 mins</p>
+                            <h3>Beard Sculpt &amp; Hot Towel Shave</h3>
+                            <p class="card-price">&#8377;399</p>
+                            <p class="card-text">
+                                Crisp cheek and neckline detailing, warm essential-oil towel compress, and soothing balm finish.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="grooming">
+                        <div class="card-body">
+                            <p class="card-meta">Grooming · 60 mins</p>
+                            <h3>Zero Fade &amp; Hair Spa Ritual</h3>
+                            <p class="card-price">&#8377;949</p>
+                            <p class="card-text">
+                                Clean skin fade haircut combined with a 20-minute nourishing cream bath and head massage.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="packages">
+                        <div class="card-body">
+                            <p class="card-meta">Packages · 75 mins</p>
+                            <h3>Campus Refresh Combo</h3>
+                            <p class="card-price">&#8377;799</p>
+                            <p class="card-text">
+                                Trendy haircut, hair wash, styling finish, plus express beard trim or brow threading.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+
+                    <article class="card service-card" data-category="packages">
+                        <div class="card-body">
+                            <p class="card-meta">Packages · 120 mins</p>
+                            <h3>Executive Weekend Glow Package</h3>
+                            <p class="card-price">&#8377;2,999</p>
+                            <p class="card-text">
+                                Signature haircut and styling, Hydra Glow facial or deep hair spa, plus hand and neck massage.
+                            </p>
+                            <a href="contact.html" class="card-link">Book This Service</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Packages Comparison Table -->
+        <section class="section-alt">
+            <div class="container">
+                <h2>Value Combo Packages</h2>
+                <p class="section-intro">
+                    Save more when you bundle your haircut, skincare, and grooming in a single visit.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Package Name</th>
+                                <th>Included Services</th>
+                                <th>Duration</th>
+                                <th>Combo Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Campus Refresh Combo</td>
+                                <td>Haircut + Wash + Styling + Beard Trim / Eyebrows</td>
+                                <td>75 mins</td>
+                                <td>&#8377;799</td>
+                            </tr>
+                            <tr>
+                                <td>Desk-to-Dinner Grooming</td>
+                                <td>Haircut + Beard Sculpt + Express De-Tan Cleanup</td>
+                                <td>90 mins</td>
+                                <td>&#8377;1,699</td>
+                            </tr>
+                            <tr>
+                                <td>Executive Weekend Glow</td>
+                                <td>Creative Cut + Blowout + Hydra Glow Facial / Hair Spa</td>
+                                <td>120 mins</td>
+                                <td>&#8377;2,999</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">Prices include all consumables and hygiene kits. Taxes if applicable at billing.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner">
+            <div class="container">
+                <h2>Picked Your Service? Reserve Your Chair.</h2>
+                <p>
+                    Book online in under a minute or message us directly on WhatsApp at 9519455232.
+                </p>
+                <a href="contact.html" class="btn btn-primary">Book Appointment Now</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Model Unisex Salon</h3>
+                    <p>Second Floor, Vinayak Plaza Mall, Maldahiya, Varanasi, Uttar Pradesh</p>
+                    <p>Open Daily: 10:00 AM – 9:00 PM</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Studio</a></li>
+                        <li><a href="services.html">Services &amp; Prices</a></li>
+                        <li><a href="contact.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Connect With Us</h3>
+                    <ul>
+                        <li><a href="https://wa.me/919519455232">WhatsApp: +91 9519455232</a></li>
+                        <li><a href="mailto:kormaxenterprises@gmail.com">Email: kormaxenterprises@gmail.com</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=Vinayak+Plaza+Mall+Maldahiya+Varanasi">Google Maps Location</a></li>
+                        <li>Instagram: [TO REPLACE: @modelunisexsalon]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Model Unisex Salon, Varanasi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
